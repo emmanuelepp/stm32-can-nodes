@@ -53,3 +53,21 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# CMake / STM32Cube build output (CMakePresets -> build/<preset>)
+build/
+compile_commands.json
+
+# Firmware artifacts not covered above
+*.bin
+*.list
+*.srec
+
+# clangd index cache
+.cache/
+
+# VS Code: share only project config, keep personal/editor state out
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
